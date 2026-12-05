@@ -1,0 +1,20 @@
+{
+  "name": "mypy_gitlab_code_quality",
+  "package": "mypy-gitlab-code-quality",
+  "version": "1.0.0",
+  "title": "مكتبة mypy_gitlab_code_quality — مكتبة mypy_gitlab_code_quality للغة APL للغة APL",
+  "description": "مكتبة mypy_gitlab_code_quality للغة APL. كلمات عربية للغة APL تلف حزمة mypy_gitlab_code_quality.",
+  "entry": "mypy_gitlab_code_quality_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mypy-gitlab-code-quality"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mypy_gitlab_code_quality"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mypy_gitlab_code_quality"
+}
