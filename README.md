@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة mypy_gitlab_code_quality للغة APL
 
 مكتبة mypy_gitlab_code_quality للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mypy_gitlab_code_quality`.
